@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "godorb",
+  "version": "1.0.0",
+  "name": "The Book Of Knownledge",
+  "description": "A white orb, a dark world, and a god made of light.",
+  "icon": "assets/godorb/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.godorb.GodOrb"],
+    "client": ["dev.godorb.client.GodOrbClient"]
+  },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
